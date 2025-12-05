@@ -1,0 +1,29 @@
+{
+  "name": "nird-mern",
+  "version": "1.0.0",
+  "description": "NIRD - Application MERN Stack pour la Résistance Numérique",
+  "main": "server/server.js",
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-client": "cd client && npm install",
+    "install-server": "cd server && npm install",
+    "install-all": "npm run install-client && npm run install-server",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "nird",
+    "mern",
+    "education",
+    "reconditionnement"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.25"
+  }
+}

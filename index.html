@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Le reconditionnement par les élèves - NIRD (Numérique Inclusif, Responsable et Durable). Un choix inclusif, responsable et durable pour l'éducation numérique.">
+    <meta name="keywords"
+        content="NIRD, reconditionnement, numérique inclusif, Linux, éducation, développement durable">
+    <title>Le reconditionnement (par les élèves) - La démarche NIRD</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Initialisation de la Résistance Numérique...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="nav-container">
+        <div class="nav-glass">
+            <div class="nav-header">
+                <h2 class="nav-title">NIRD</h2>
+                <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="http://localhost:5174/accueil" class="nav-link">🐝 Accueil</a></li>
+                <li><a href="https://nird.forge.apps.education.fr/demarche/" class="nav-link">🚸 Démarche</a></li>
+                <li><a href="https://nird.forge.apps.education.fr/pilotes/" class="nav-link">🏫 Pilotes</a></li>
+                <li><a href="https://nird.forge.apps.education.fr/linux/" class="nav-link">🐧 Linux</a></li>
+                <li><a href="https://nird.forge.apps.education.fr/tools/" class="nav-link">🧰 Boîte à outils</a></li>
+                <li><a href="#" class="nav-link active">♻️ Reconditionnement</a></li>
+                <li><a href="https://nird.forge.apps.education.fr/collectivites/" class="nav-link">🏛️ Collectivités</a>
+                </li>
+                <li><a href="https://nird.forge.apps.education.fr/pourquoi/" class="nav-link">❓ Pourquoi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title glitch-text" data-text="Le Reconditionnement">
+                    Le Reconditionnement
+                </h1>
+                <p class="hero-subtitle neon-text">par les Élèves</p>
+                <div class="hero-divider"></div>
+                <p class="hero-description">
+                    Une démarche <span class="highlight-cyan">inclusive</span>,
+                    <span class="highlight-green">responsable</span> et
+                    <span class="highlight-cyan">durable</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section id="introduction" class="content-section">
+            <div class="container">
+                <div class="glass-panel">
+                    <div class="panel-glow"></div>
+                    <h2 class="section-title">Qu'est-ce que le reconditionnement ?</h2>
+
+                    <div class="content-text">
+                        <p>
+                            Cette page explique pourquoi le reconditionnement est au cœur de la démarche NIRD.
+                            Mais elle n'explique pas comment s'y prendre. Nous proposerons bientôt de la
+                            documentation à ce sujet.
+                            Et en attendant, <a href="https://edurl.fr/tchap-laforgeedu-nird"
+                                class="link-neon">rendez-vous sur nos forums Tchap</a>
+                            pour en discuter.
+                        </p>
+
+                        <p>
+                            Le <strong>reconditionnement de PC</strong> désigne le processus de remise en état
+                            d'ordinateurs non-neufs
+                            pour leur donner une seconde vie, tout en garantissant leur bon fonctionnement et leur
+                            conformité aux besoins
+                            des utilisateurs.
+                        </p>
+
+                        <div class="info-box">
+                            <h3>En pratique, cela consiste à :</h3>
+                            <ul class="check-list">
+                                <li>Récupérer des ordinateurs usagés (particuliers, entreprises, administrations)
+                                </li>
+                                <li>Effacer toutes les données personnelles pour garantir la confidentialité</li>
+                                <li>Nettoyer et réparer les composants matériels (écran, clavier, batterie, etc.)
+                                </li>
+                                <li>Tester et remplacer si nécessaire les pièces défectueuses</li>
+                                <li>Réinstaller un système d'exploitation, par exemple Linux, et des logiciels de
+                                    base</li>
+                            </ul>
+                        </div>
+
+                        <p>
+                            Le reconditionnement en logiciels libres sous système d'exploitation libre
+                            <a href="https://nird.forge.apps.education.fr/linux/" class="link-neon">Linux</a>
+                            est l'une des actions clés de la démarche NIRD. Cela peut se faire par des adultes de
+                            l'établissement.
+                            Mais nous encourageons les collèges et lycées à monter des <strong>projets de
+                                reconditionnement réalisés
+                                par les élèves eux-mêmes</strong> car cela coche de nombreuses cases de la démarche.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Three Pillars Section -->
+        <section id="pillars" class="pillars-section">
+            <div class="container">
+                <h2 class="section-title text-center">Les Trois Piliers du NIRD</h2>
+                <p class="section-subtitle">Une approche globale pour une éducation numérique moderne</p>
+
+                <div class="pillars-grid">
+                    <!-- Pillar 1: Inclusif -->
+                    <article class="pillar-card" data-pillar="1">
+                        <div class="card-glow"></div>
+                        <div class="card-header">
+                            <div class="card-icon cyan-glow">1️⃣</div>
+                            <h3 class="card-title">Un choix inclusif</h3>
+                            <p class="card-subtitle">Un apprentissage actif et valorisant pour tous</p>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-intro">
+                                Mettre les élèves au cœur du reconditionnement informatique transforme une activité
+                                technique en véritable levier pédagogique.
+                            </p>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Apprendre en faisant :</strong> en démontant, diagnostiquant, réparant
+                                    et
+                                    réinstallant des ordinateurs, puis en formant leurs pairs et même leurs
+                                    professeurs,
+                                    les élèves développent des compétences concrètes en informatique, bien au-delà
+                                    de
+                                    la simple utilisation d'outils numériques.
+                                </li>
+                                <li>
+                                    <strong>Valoriser tous les profils :</strong> le travail en équipe (inventaire,
+                                    technique, tests, documentation, communication) et le souci de la mixité
+                                    permettent
+                                    à chaque élève de contribuer selon ses talents.
+                                </li>
+                                <li>
+                                    <strong>Encourager l'autonomie et la confiance :</strong> les élèves deviennent
+                                    acteurs d'un projet concret qui aboutit à un résultat tangible et valorisant :
+                                    un ordinateur remis en service et utilisable.
+                                </li>
+                                <li>
+                                    <strong>Réduire les inégalités :</strong> les ordinateurs reconditionnés sont
+                                    réutilisés par l'établissement, redistribués à des écoles voisines ou à des
+                                    familles
+                                    dans le besoin, ce qui renforce la solidarité.
+                                </li>
+                                <li>
+                                    <strong>Mobiliser la communauté éducative :</strong> enseignants, direction,
+                                    parents,
+                                    collectivités locales et associations sont impliqués dans le projet, chacun
+                                    trouvant
+                                    un rôle et une valeur ajoutée.
+                                </li>
+                            </ul>
+
+                            <p class="card-conclusion">
+                                Le reconditionnement devient une expérience collective et inclusive, bénéfique à
+                                l'ensemble de la communauté scolaire et au-delà.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Pillar 2: Responsable -->
+                    <article class="pillar-card" data-pillar="2">
+                        <div class="card-glow"></div>
+                        <div class="card-header">
+                            <div class="card-icon green-glow">2️⃣</div>
+                            <h3 class="card-title">Un choix responsable</h3>
+                            <p class="card-subtitle">Former à la citoyenneté numérique et à l'esprit critique</p>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-intro">
+                                Confier aux élèves la responsabilité du reconditionnement, sous encadrement, est une
+                                manière d'enseigner la responsabilité individuelle et collective.
+                            </p>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Développer l'esprit d'équipe et le sens du collectif :</strong> chaque
+                                    reconditionnement nécessite coopération et organisation. Les élèves apprennent à
+                                    documenter, partager et rendre compte de leur travail de manière structurée.
+                                </li>
+                                <li>
+                                    <strong>Éthique et protection des données :</strong> en reconditionnant des
+                                    ordinateurs, les élèves découvrent l'importance de l'effacement sécurisé des
+                                    données et du respect de la vie privée.
+                                </li>
+                                <li>
+                                    <strong>Développer l'esprit critique :</strong> en manipulant eux-mêmes le
+                                    matériel et les logiciels, les élèves acquièrent une compréhension technique
+                                    qui les rend moins dépendants des solutions toutes faites et plus capables de
+                                    juger la fiabilité et l'intérêt des outils numériques.
+                                </li>
+                                <li>
+                                    <strong>Construire une culture citoyenne :</strong> les élèves comprennent que
+                                    l'informatique ne se résume pas à la consommation de produits neufs, mais
+                                    qu'elle
+                                    peut être pensée comme un commun numérique au service de l'éducation et de
+                                    l'inclusion.
+                                </li>
+                                <li>
+                                    <strong>Réseau de partenaires :</strong> le projet peut s'appuyer sur la
+                                    contribution des entreprises locales (don d'ordinateurs), des associations de
+                                    recyclage ou d'inclusion numérique, et des autres établissements scolaires du
+                                    bassin territorial, avec le soutien de la collectivité.
+                                </li>
+                                <li>
+                                    <strong>Effet d'entraînement :</strong> les partenaires et les familles voient
+                                    l'école comme un acteur citoyen du territoire, capable d'impliquer les jeunes
+                                    dans des projets concrets et solidaires.
+                                </li>
+                            </ul>
+
+                            <p class="card-conclusion">
+                                Le reconditionnement par les élèves constitue une forte expérience éducative, qui
+                                forme à la fois des compétences techniques et des valeurs citoyennes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Pillar 3: Durable -->
+                    <article class="pillar-card" data-pillar="3">
+                        <div class="card-glow"></div>
+                        <div class="card-header">
+                            <div class="card-icon cyan-glow">3️⃣</div>
+                            <h3 class="card-title">Un choix durable</h3>
+                            <p class="card-subtitle">Agir concrètement pour l'environnement et la sobriété numérique
+                            </p>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-intro">
+                                Le reconditionnement par les élèves n'est pas seulement une activité technique,
+                                c'est aussi une expérience de développement durable appliqué.
+                            </p>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Allonger la durée de vie du matériel :</strong> en redonnant plusieurs
+                                    années d'usage à des ordinateurs obsolètes, les élèves prennent conscience de
+                                    l'impact écologique du matériel numérique et de l'importance du réemploi.
+                                </li>
+                                <li>
+                                    <strong>Réduire les déchets électroniques :</strong> chaque machine sauvée est
+                                    un déchet en moins, et chaque geste devient une preuve visible d'écologie
+                                    numérique. Ils voient concrètement que leurs actions ont un effet positif pour
+                                    la planète.
+                                </li>
+                                <li>
+                                    <strong>Sensibiliser à la sobriété numérique :</strong> le projet donne
+                                    l'occasion de discuter avec les élèves de la consommation de ressources, du
+                                    recyclage et de la responsabilité environnementale liée au numérique.
+                                </li>
+                                <li>
+                                    <strong>Redistribution solidaire :</strong> les ordinateurs reconditionnés sous
+                                    Linux sont utilisés non seulement par l'établissement, mais aussi par des écoles
+                                    voisines et par des familles du territoire, notamment celles qui n'ont pas les
+                                    moyens d'acheter du matériel neuf.
+                                </li>
+                                <li>
+                                    <strong>Créer une dynamique collective :</strong> l'établissement devient un
+                                    acteur local du développement durable, reconnu pour ses actions concrètes et
+                                    visibles au service de l'écologie et de l'inclusion.
+                                </li>
+                            </ul>
+
+                            <p class="card-conclusion">
+                                Le reconditionnement par les élèves est à la fois une action éducative, écologique
+                                et solidaire, qui fait de l'établissement un pôle de responsabilité sociale et
+                                environnementale ouvert sur son territoire.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <div class="cta-glass">
+                    <div class="cta-glow"></div>
+                    <h2 class="cta-title">Rejoignez la Résistance Numérique</h2>
+                    <p class="cta-text">
+                        Discutez avec la communauté NIRD et découvrez comment mettre en place le
+                        reconditionnement dans votre établissement.
+                    </p>
+                    <a href="https://edurl.fr/tchap-laforgeedu-nird" class="btn-primary" id="cta-button">
+                        <span class="btn-text">Rejoindre le forum Tchap</span>
+                        <span class="btn-glow"></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">La Démarche NIRD</h3>
+                    <p class="footer-description">
+                        Numérique Inclusif, Responsable et Durable
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Liens Utiles</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://edurl.fr/tchap-demarche-nird" class="footer-link">Salon Tchap</a></li>
+                        <li><a href="https://mastodon.mim-libre.fr/@demarchenird" class="footer-link">Compte
+                                Mastodon</a></li>
+                        <li><a href="https://forge.apps.education.fr/nird" class="footer-link">GitLab</a></li>
+                        <li><a href="https://nird.forge.apps.education.fr/linux" class="footer-link">Distributions</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Ressources</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://edurl.fr/tchap-laforgeedu-nird" class="footer-link">Forum Tchap</a>
+                        </li>
+                        <li><a href="https://docs.forge.apps.education.fr/" class="footer-link">Forge des communs
+                                numériques éducatifs</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2025 NIRD - Résistance Numérique pour l'Éducation
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
